@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Hasil Presentasi Proyek Pameran — Marcell Chandra Kenchana (322310015)</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 12pt;
+            line-height: 1.5;
+            color: #000000;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 24px 20px 60px;
+            background: #f3f4f6;
+        }
+        .toolbar {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: space-between;
+            align-items: center;
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            padding: 10px 16px;
+            margin-bottom: 18px;
+        }
+        .toolbar button {
+            background: #1f2937;
+            color: #ffffff;
+            border: none;
+            padding: 7px 14px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .toolbar button.sec {
+            background: #ffffff;
+            color: #1f2937;
+            border: 1px solid #9ca3af;
+        }
+        .paper {
+            background: #ffffff;
+            padding: 50px 56px;
+            border: 1px solid #d1d5db;
+        }
+        .title-block {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        .title-block h1 {
+            font-size: 14pt;
+            margin: 0 0 2px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .title-block p {
+            margin: 0;
+            font-size: 12pt;
+            font-weight: bold;
+            text-align: center;
+        }
+        .identitas {
+            margin: 12px 0 16px;
+            padding-bottom: 10px;
+            border-bottom: 1.5px solid #000000;
+            font-size: 11.5pt;
+            line-height: 1.45;
+        }
+        .identitas p {
+            margin: 2px 0;
+            text-align: left;
+        }
+        h2 {
+            font-size: 12pt;
+            font-weight: bold;
+            margin: 18px 0 8px;
+            text-transform: uppercase;
+        }
+        h3 {
+            font-size: 12pt;
+            font-weight: bold;
+            margin: 12px 0 6px;
+        }
+        p {
+            margin: 0 0 9px;
+            text-align: justify;
+        }
+        ul {
+            margin: 4px 0 10px;
+            padding-left: 22px;
+        }
+        li {
+            margin-bottom: 4px;
+            text-align: justify;
+        }
+        table.data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0 16px;
+            font-size: 10.5pt;
+            line-height: 1.35;
+        }
+        table.data-table th, table.data-table td {
+            border: 1px solid #000000;
+            padding: 6px 8px;
+            vertical-align: top;
+            text-align: left;
+        }
+        table.data-table th {
+            background: #f2f2f2;
+            font-weight: bold;
+            text-align: center;
+        }
+        table.photo-grid {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0 16px;
+        }
+        table.photo-grid td {
+            width: 50%;
+            border: 1px solid #000000;
+            padding: 12px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .photo-slot {
+            height: 145px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555555;
+            font-size: 10pt;
+            font-style: italic;
+        }
+        .photo-cap {
+            font-size: 10pt;
+            line-height: 1.35;
+            border-top: 1px solid #cccccc;
+            padding-top: 6px;
+            margin-top: 6px;
+        }
+        .photo-cap a {
+            color: #0000ee;
+            font-size: 9pt;
+            word-break: break-all;
+        }
+        @media print {
+            body { background: #ffffff; padding: 0; }
+            .toolbar { display: none; }
+            .paper { border: none; padding: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="toolbar">
+    <span style="font-size:13px; color:#374151;"><strong>Format Resume Standar (Ringkas &amp; Natural)</strong> — Siap salin langsung ke Word.</span>
+    <div style="display:flex; gap:8px;">
+        <button type="button" onclick="copyToWord()">Salin Semua ke Word</button>
+        <button type="button" class="sec" onclick="window.print()">Cetak / Save PDF</button>
+    </div>
+</div>
+
+<div class="paper" id="report-content">
+    <div class="title-block">
+        <h1>LAPORAN HASIL PRESENTASI PROYEK PAMERAN</h1>
+        <p>Ujian Akhir Semester (UAS) — Perancangan dan Pengembangan Sistem Informasi (PPSI)</p>
+    </div>
+
+    <div class="identitas">
+        <p><strong>Nama / NIM</strong> : Marcell Chandra Kenchana / 322310015</p>
+        <p><strong>Program Studi</strong> : Sistem Informasi, Fakultas Teknologi dan Desain, Universitas Ma Chung</p>
+        <p><strong>Dosen Pengampu</strong> : Meme Susilowati, S.Kom., MMSI</p>
+        <p><strong>Nama Proyek</strong> : SI Evaluasi Kurikulum — Sistem Informasi Evaluasi Kurikulum Program Studi Berbasis Web Terintegrasi Dashboard Analitik (Booth 12)</p>
+        <p><strong>Tim Pengembang</strong> : Kurniawan Michael Bimantara (322310013), Marcell Chandra Kenchana (322310015), William Christopher Linardi (322310020)</p>
+        <p><strong>Pelaksanaan Pameran</strong> : Senin, 30 November 2026 (11.00–14.00 WIB)</p>
+        <p><strong>Tautan Aplikasi</strong> : <a href="https://evaluasi-kurikulum.kmw.my.id/auth/login.php" target="_blank">https://evaluasi-kurikulum.kmw.my.id/auth/login.php</a></p>
+    </div>
+
+    <h2>1. Evaluasi Proyek</h2>
+
+    <h3>a. Penjelasan Proyek yang Dieksekusi Bersama Tim (Resume 2 Halaman)</h3>
+
+    <p>Proyek yang kami kerjakan berjudul SI Evaluasi Kurikulum untuk Program Studi Sistem Informasi Universitas Ma Chung. Proyek ini berangkat dari kebiasaan pengumpulan evaluasi kurikulum dan Tracer Study yang selama ini masih memakai Google Forms secara terpisah di tiap semester dan tiap kelompok responden. Awalnya cara itu memang terasa praktis, tetapi saat data mulai banyak, berkas jadi tercecer, staf prodi harus rekap manual di Excel untuk bikin grafik, dan susah melihat perbandingan antar periode. Dari sisi pengisi kuesioner juga sering repot kalau koneksi putus atau browser tidak sengaja tertutup karena isiannya belum tersimpan.</p>
+
+    <p>Untuk mengatasi hal tersebut, kami membuat aplikasi web terpusat yang menghubungkan proses pengisian kuesioner langsung dengan dashboard analitik. Tujuannya agar responden bisa mengisi dengan nyaman tanpa takut datanya hilang, sementara pihak prodi bisa langsung melihat hasil evaluasi dalam bentuk grafik untuk bahan rapat kurikulum maupun akreditasi.</p>
+
+    <p>Secara teknis, web ini dibangun memakai PHP Native dengan database MySQL yang terdiri dari 15 tabel. Tampilannya memakai Tailwind CSS supaya rapi dibuka di laptop maupun HP, dan bagian grafiknya memakai Chart.js. Untuk keamanan dasar, password pengguna sudah di-hash memakai bcrypt, hak akses dipisahkan sesuai peran supaya responden tidak bisa masuk halaman admin, serta dilengkapi proteksi CSRF dan PDO Prepared Statements untuk mencegah manipulasi input.</p>
+
+    <p>Sistem ini punya lima peran, yaitu Admin Prodi sebagai pengelola serta empat peran responden: Mahasiswa, Dosen, Alumni, dan Perusahaan. Alur kerjanya dibagi menjadi tiga bagian utama. Pertama, portal pengisian kuesioner untuk responden yang dibagi jadi dua tab supaya tidak terlalu panjang. Tab pertama memuat 55 mata kuliah dan 15 Bahan Kajian dengan fitur pencarian serta filter semester dan bahan kajian (khusus Perusahaan otomatis dikelompokkan per bahan kajian agar lebih mudah dipahami). Tab kedua berisi pertanyaan kompetensi umum yang otomatis menyesuaikan peran yang login, misalnya pertanyaan soal waktu tunggu kerja dan gaji hanya muncul untuk Alumni. Jika responden memberi nilai rendah (1 atau 2), muncul kolom alasan wajib minimal 10 karakter. Semua jawaban langsung tersimpan otomatis sebagai draf (Save &amp; Recovery) di database bersama posisi tab terakhirnya, jadi pengisi bisa lanjut kapan saja. Setelah di-submit final, jawaban dikunci dan tiap akun hanya bisa mengisi satu kali per periode.</p>
+
+    <p>Bagian kedua adalah Dashboard Analitik untuk Admin Prodi. Semua jawaban final langsung masuk ke dashboard yang menampilkan tiga angka ringkasan utama (total akun responden, pengisian selesai per peran, dan jumlah mata kuliah aktif), Grafik Radar "Tren Warna Prodi" untuk 5 kategori kompetensi (K1–K5) yang membandingkan jawaban Alumni dengan Perusahaan, serta peringkat 5 mata kuliah nilai tertinggi dan 5 terendah. Data bisa difilter berdasarkan periode, peran, kelompok dan jenis mata kuliah, hingga tahun lulus. Khusus bagian Tracer Study, ada ringkasan waktu tunggu kerja di bawah 6 bulan, kesesuaian bidang SI/TI, gaji di atas UMP, grafik status dan level perusahaan, grafik profesi, serta tabel rekap ulasan responden.</p>
+
+    <p>Bagian ketiga adalah menu pengelolaan untuk Admin, mulai dari buka-tutup periode evaluasi, pengelolaan data master 4 peran dengan fitur impor massal lewat Excel/CSV beserta Log Impor, pengaturan bank pertanyaan dan mata kuliah secara dinamis, hingga menu Tiket Bantuan. Penghapusan data memakai sistem nonaktif sementara (Soft Delete) supaya riwayat evaluasi lama tidak rusak, dan hasil laporan bisa langsung diunduh ke PDF maupun Excel.</p>
+
+    <p>Sebelum pameran, kami sudah melakukan pengujian internal (Black-Box Testing) sebanyak 46 kasus uji dengan hasil 100% lolos, lalu dilanjutkan 18 skenario UAT untuk lima peran yang semuanya berjalan baik. Aplikasi juga sudah kami pasang ke hosting online di evaluasi-kurikulum.kmw.my.id lengkap dengan data contoh berbasis Tracer Study 2024 (51 akun), pilihan login demo cepat, dan tombol reset data, sambil tetap menyiapkan backup lokal di XAMPP.</p>
+
+    <h3>b. Apa yang Berjalan Sesuai Rencana?</h3>
+    <p>Sebagian besar target yang kami tulis di PMP dan SRS berhasil tercapai. Fitur-fitur inti seperti login lima peran, formulir dua tab dengan simpan otomatis, impor akun lewat Excel/CSV, Soft Delete, dashboard analitik beserta Tracer Study, ekspor PDF/Excel, dan tiket bantuan semuanya berjalan normal. Teknologi yang dipakai juga tetap konsisten dari awal sampai akhir (PHP Native, MySQL, Tailwind CSS, dan Chart.js) tanpa perlu ganti di tengah jalan, dan seluruh 46 skenario pengujian QA lolos tanpa error berat.</p>
+
+    <h3>c. Apa yang Tidak Sesuai Rencana?</h3>
+    <ul>
+        <li>Jumlah anggota tim berubah di tahap akhir dan pameran, dari rencana awal 4 orang di PMP menjadi 3 orang (Michael, Marcell, dan William), sehingga kami membagi ulang tugas dokumentasi, cetak poster, dan persiapan stan dengan target 15 pengunjung.</li>
+        <li>Pelaksanaan UAT awalnya direncanakan langsung bersama pihak prodi dan mitra, tetapi karena keterbatasan jadwal akhirnya kami lakukan lewat simulasi peran (roleplay) secara internal memakai data contoh.</li>
+        <li>Di rencana awal aplikasi cukup jalan di localhost tanpa biaya hosting, namun menjelang pameran kami putuskan naik ke hosting online (evaluasi-kurikulum.kmw.my.id) dan menambah akses login demo cepat serta tombol reset supaya lebih enak saat didemokan.</li>
+        <li>Data uji yang awalnya hanya dummy sederhana akhirnya kami perbarui memakai nama perusahaan nyata dan proporsi Tracer Study 2024 agar tampilan grafiknya lebih realistis.</li>
+    </ul>
+
+    <h3>d. Apa yang Berjalan Tepat Waktu, Lebih Cepat, dan Lebih Lambat beserta Penyebabnya?</h3>
+    <ul>
+        <li><strong>Tepat waktu:</strong> Tahap inisiasi (7–8 September), perencanaan (9–11 September), seluruh tahap pengerjaan sistem mulai dari SRS, desain Figma, hingga integrasi modul (29 September–30 Oktober), pengujian QA dan UAT (2–6 November), serta perbaikan bug (6–9 November) berjalan sesuai durasi di logbook. Hal ini terbantu karena struktur 15 tabel database dan alur halaman sudah disepakati sejak awal jadi tidak banyak bongkar pasang saat coding.</li>
+        <li><strong>Lebih cepat / hemat waktu:</strong> Karena beberapa tugas kami kerjakan paralel, modul autentikasi dan master data (5–8 Oktober) sudah bisa mulai sebelum desain Figma (2–7 Oktober) selesai penuh. Pengujian QA (2–3 November) juga langsung jalan bareng tinjauan kesiapan sistem (2 November), dan perbaikan bug langsung dimulai di hari terakhir UAT (6 November). Akibatnya sistem teknis tuntas lebih cepat pada 9 November, sehingga masih ada waktu untuk setup hosting dan menyiapkan data demo.</li>
+        <li><strong>Lebih lambat / bergeser:</strong> Penyusunan Laporan Proyek yang awalnya dianggarkan 3 hari melebar menjadi 10–20 November, dan Artikel Proyek bergeser ke 23–27 November. Penyebabnya karena kami perlu menyelaraskan ulang isi PMP lama, SRS, pembaruan logbook 20 tugas, gambar diagram, serta penyesuaian jumlah anggota tim dan format penulisan artikel. Selain itu jadwal pameran yang di logbook diperkirakan pertengahan November juga mundur ke 30 November mengikuti jadwal kampus.</li>
+    </ul>
+
+    <h2>2. Hasil Pameran (Presentasi ke 5 Pengunjung — Bagian Marcell)</h2>
+    <p>Pameran dilaksanakan pada Senin, 30 November 2026 pukul 11.00–14.00 WIB (persiapan mulai pukul 10.00 WIB). Booth 12 mendapat 15 pengunjung unik dari prodi Sistem Informasi, Manajemen, Teknik Industri, dan Teknik Informatika, sehingga target minimal tim 3 orang terpenuhi. Berikut data 5 pengunjung yang saya presentasikan langsung:</p>
+
+    <h3>a. Data Pengunjung dan Hasil Diskusi</h3>
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th style="width:5%;">No</th>
+                <th style="width:19%;">Nama &amp; NIM</th>
+                <th style="width:13%;">Prodi</th>
+                <th style="width:21%;">Pertanyaan Diskusi</th>
+                <th style="width:29%;">Jawaban yang Diberikan</th>
+                <th style="width:13%;">Saran</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="text-align:center;">1</td>
+                <td>Ludevica Ayuningtyas Susanto<br>(322510006)</td>
+                <td>Sistem Informasi</td>
+                <td>Apakah bisa dikembangkan lagi dengan menggunakan AI recognition?</td>
+                <td>Bisa untuk pengembangan ke depannya. Saat ini sistem masih fokus mengolah data angka dan grafik dulu, nanti kalau ditambah AI bisa dipakai buat membantu merangkum saran teks dari responden supaya prodi lebih cepat membacanya.</td>
+                <td>Tidak ada</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;">2</td>
+                <td>Aditya Nataniel<br>(322510018)</td>
+                <td>Sistem Informasi</td>
+                <td>Siapa saja pengguna yang bisa mengakses sistem ini?</td>
+                <td>Ada 5 peran yang bisa akses, yaitu Admin Prodi sebagai pengelola, ditambah 4 peran responden: Mahasiswa, Dosen, Alumni, dan Perusahaan. Tampilan pertanyaannya nanti otomatis menyesuaikan peran yang login.</td>
+                <td>Untuk huruf dibesarkan sedikit aja</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;">3</td>
+                <td>Risma Fitri Aprillia<br>(322510013)</td>
+                <td>Sistem Informasi</td>
+                <td>Apa bedanya ini sama kurikulum?</td>
+                <td>Kalau kurikulum itu kan daftar mata kuliah dan materinya, sedangkan web ini alat untuk mengevaluasinya. Jadi masukan dari mahasiswa, dosen, alumni, dan perusahaan ditampung di sini supaya prodi tahu bagian mana yang perlu diperbaiki.</td>
+                <td>Sudah bagus</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;">4</td>
+                <td>Umar Muhamad<br>(322510010)</td>
+                <td>Sistem Informasi</td>
+                <td>Selain Excel, apakah bisa impor data lain?</td>
+                <td>Untuk sekarang baru mendukung format Excel (.xlsx) dan CSV karena itu yang paling sering dipakai staf admin. Kalau ke depan mau dikembangkan, bisa disambungkan langsung ke data SIAKAD kampus supaya otomatis.</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;">5</td>
+                <td>Immanuel Hadikusumo<br>(312310019)</td>
+                <td>Teknik Informatika</td>
+                <td>Bagaimana keamanannya?</td>
+                <td>Password user sudah dienkripsi (bcrypt) dan tiap peran punya batas akses sendiri jadi responden tidak bisa buka halaman admin. Selain itu form dan query database sudah pakai CSRF token dan PDO prepared statement biar aman dari manipulasi input.</td>
+                <td>-</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>b. Dokumentasi Foto Saat Kunjungan</h3>
+    <p>Berikut dokumentasi foto bersama lima pengunjung di Booth 12 dan foto penutup bersama seluruh peserta pameran serta dosen pengampu.</p>
+
+    <table class="photo-grid">
+        <tr>
+            <td>
+                <div class="photo-slot">[Tempelkan Foto 1: Kunjungan Ludevica Ayuningtyas Susanto]</div>
+                <div class="photo-cap"><strong>Foto 1.</strong> Kunjungan Ludevica Ayuningtyas Susanto (322510006)<br><a href="https://drive.google.com/open?id=1kboeqpWjNwWQ0o6t9qK0beoIGMN7CYKO" target="_blank">Link Google Drive Foto</a></div>
+            </td>
+            <td>
+                <div class="photo-slot">[Tempelkan Foto 2: Kunjungan Aditya Nataniel]</div>
+                <div class="photo-cap"><strong>Foto 2.</strong> Kunjungan Aditya Nataniel (322510018)<br><a href="https://drive.google.com/open?id=1-gLoEjetc_gthBYe0ZqFKmUxGnYB2xiF" target="_blank">Link Google Drive Foto</a></div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="photo-slot">[Tempelkan Foto 3: Kunjungan Risma Fitri Aprillia]</div>
+                <div class="photo-cap"><strong>Foto 3.</strong> Kunjungan Risma Fitri Aprillia (322510013)<br><a href="https://drive.google.com/open?id=1col7Xk-z_YH31wO6pZCxASw2nFQ5b_II" target="_blank">Link Google Drive Foto</a></div>
+            </td>
+            <td>
+                <div class="photo-slot">[Tempelkan Foto 4: Kunjungan Umar Muhamad]</div>
+                <div class="photo-cap"><strong>Foto 4.</strong> Kunjungan Umar Muhamad (322510010)<br><a href="https://drive.google.com/open?id=1g1kYNwCZaWAALOv5J9tbgtXJySpUICBQ" target="_blank">Link Google Drive Foto</a></div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="photo-slot">[Tempelkan Foto 5: Kunjungan Immanuel Hadikusumo]</div>
+                <div class="photo-cap"><strong>Foto 5.</strong> Kunjungan Immanuel Hadikusumo (312310019)<br><a href="https://drive.google.com/open?id=1nRisNpIERhZJ5woVCaOIGv0UiVLi4iZe" target="_blank">Link Google Drive Foto</a></div>
+            </td>
+            <td>
+                <div class="photo-slot">[Tempelkan Foto 6: 1 Foto Terbaik Bersama Seluruh Peserta &amp; Dosen]</div>
+                <div class="photo-cap"><strong>Foto 6.</strong> Dokumentasi Bersama Seluruh Peserta Pameran PPSI 2026 &amp; Dosen Pengampu</div>
+            </td>
+        </tr>
+    </table>
+
+    <h3>c. Evaluasi Pameran Secara Keseluruhan</h3>
+
+    <p><strong>1) Apa yang Sudah Berjalan dengan Baik?</strong></p>
+    <p>Target minimal 15 pengunjung berhasil terpenuhi dari empat prodi berbeda. Web yang sudah di-hosting berjalan lancar selama tiga jam pameran tanpa kendala server, dan grafik dashboard tampil penuh. Adanya fitur login demo cepat, tombol reset data, poster A4 di standing board, serta panduan demo singkat membuat kami bertiga jauh lebih gampang saat menjelaskan alur aplikasi ke pengunjung.</p>
+
+    <p><strong>2) Apa yang Belum Berjalan dengan Baik?</strong></p>
+    <p>Dari masukan Aditya Nataniel, ukuran huruf di beberapa tabel dan teks kecil pada dashboard masih terasa agak kecil kalau dilihat sambil berdiri di depan meja. Selain itu, saat ada rombongan pengunjung yang datang bersamaan, penjelasan sempat agak cepat sehingga beberapa pengunjung hanya mengisi tanda strip (-) di kolom pertanyaan Google Form. Di awal juga masih ada pengunjung yang mengira web ini berisi daftar kurikulum biasa, jadi kalimat pembuka sebenarnya perlu langsung menegaskan bahwa aplikasi ini adalah alat evaluasi kurikulum. Sempat pula ada satu pengunjung yang salah pilih nomor booth di form panitia, meski akhirnya sudah diinput ulang.</p>
+
+    <p><strong>3) Rencana Tindak Lanjut</strong></p>
+    <ul>
+        <li>Memperbesar ukuran font pada tabel dan keterangan grafik di halaman dashboard supaya lebih nyaman dibaca.</li>
+        <li>Ke depannya mengintegrasikan login dan data akun dengan SIAKAD kampus supaya tidak perlu impor Excel berulang kali.</li>
+        <li>Mencoba menambahkan fitur ringkasan otomatis berbasis AI untuk membantu membaca saran teks atau alasan nilai rendah dari responden.</li>
+        <li>Menambahkan pengingat otomatis via Email atau WhatsApp saat periode evaluasi dibuka agar partisipasi alumni dan perusahaan makin tinggi.</li>
+    </ul>
+</div>
+
+<script>
+function copyToWord() {
+    const el = document.getElementById('report-content');
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    try {
+        document.execCommand('copy');
+        alert('Seluruh isi Laporan UAS berhasil disalin! Silakan langsung Paste (Ctrl+V) ke Microsoft Word.');
+    } catch (e) {
+        alert('Gagal menyalin otomatis. Silakan tekan Ctrl+A lalu Ctrl+C.');
+    }
+    sel.removeAllRanges();
+}
+</script>
+</body>
+</html>
